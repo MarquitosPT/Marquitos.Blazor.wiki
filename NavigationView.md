@@ -3,8 +3,6 @@ Represents a container that enables navigation of app content. It has a header, 
 
 ![NavigationView Preview](assets/NavigationView.png)
 
-[[assets/NavigationView.png]]
-
 Example:
 ```html
 <NavigationView IsBackButtonVisible="true">
