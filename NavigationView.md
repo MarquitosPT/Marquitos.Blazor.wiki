@@ -7,7 +7,20 @@ Example:
 ```html
 <NavigationView IsBackButtonVisible="true">
     <MenuItems>
-        <NavMenu/>
+        <NavigationViewItem>
+            <Icon>…</Icon>
+            <Content>Home</Content>
+        </NavigationViewItem>
+        <NavigationViewItem>
+            <Icon>…</Icon>
+            <Content>More options</Content>
+            <MenuItems>
+                <NavigationViewItem>
+                    <Icon>…</Icon>
+                    <Content>Sub menu example</Content>
+                </NavigationViewItem>
+            </MenuItems>
+        </NavigationViewItem>
     </MenuItems>
 
     <Frame>
