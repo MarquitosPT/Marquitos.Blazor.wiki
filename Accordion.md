@@ -13,7 +13,7 @@
 
 
 # AccordionItem
-The AccordionItem can only be created inside an **Accordion** component.
+The **AccordionItem** can only be created inside an **Accordion** component.
 
 ## Properties
 
