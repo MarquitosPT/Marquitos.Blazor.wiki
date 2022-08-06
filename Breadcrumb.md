@@ -2,6 +2,8 @@
 
 ## Properties
 
+| Name | Type | Description |
+| ---- | ---- | ----------- |
 
 ## Methods
 
