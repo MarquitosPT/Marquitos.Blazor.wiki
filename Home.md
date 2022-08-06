@@ -8,9 +8,9 @@ Marquitos Blazor Components library is composed by the following components.
 - [Breadcrumb](https://github.com/MarquitosPT/Marquitos.Blazor/wiki/Breadcrumb)
 - [Button](https://github.com/MarquitosPT/Marquitos.Blazor/wiki/Button)
 - [Card](https://github.com/MarquitosPT/Marquitos.Blazor/wiki/Card)
-- Chart
-- Dialog
-- Grid
+- [Chart](https://github.com/MarquitosPT/Marquitos.Blazor/wiki/Chart)
+- [Dialog](https://github.com/MarquitosPT/Marquitos.Blazor/wiki/Dialog)
+- [Grid](https://github.com/MarquitosPT/Marquitos.Blazor/wiki/Grid)
 - [NavigationView](https://github.com/MarquitosPT/Marquitos.Blazor/wiki/NavigationView)
 - SvgIcon
 - TabSet
