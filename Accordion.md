@@ -8,6 +8,8 @@
 
 ## Methods
 
+## Events
+
 
 # AccordionItem
 
@@ -20,3 +22,7 @@
 | Body | RenderFragment | The body content. |
 
 ## Methods
+
+## Events
+
+
