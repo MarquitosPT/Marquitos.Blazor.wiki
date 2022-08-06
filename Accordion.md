@@ -5,6 +5,7 @@
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | AllowMultiplePanelsOpen | boolean | Toggles between multi panels open or just one at time |
+| ChildContent | RenderFragment | Allows to create AccordionItems inside. |
 
 ## Methods
 
