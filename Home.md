@@ -12,9 +12,9 @@ Marquitos Blazor Components library is composed by the following components.
 - [Dialog](https://github.com/MarquitosPT/Marquitos.Blazor/wiki/Dialog)
 - [Grid](https://github.com/MarquitosPT/Marquitos.Blazor/wiki/Grid)
 - [NavigationView](https://github.com/MarquitosPT/Marquitos.Blazor/wiki/NavigationView)
-- SvgIcon
-- TabSet
-- ToggleSwitch
+- [SvgIcon](https://github.com/MarquitosPT/Marquitos.Blazor/wiki/SvgIcon)
+- [TabSet](https://github.com/MarquitosPT/Marquitos.Blazor/wiki/TabSet)
+- [ToggleSwitch](https://github.com/MarquitosPT/Marquitos.Blazor/wiki/ToggleSwitch)
 
 ## Usage
 Add the latest `Marquitos.AspNetCore.Components` nuget package to your project references:
