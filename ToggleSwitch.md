@@ -14,4 +14,4 @@
 ## Events
 | Name | Parameters | Description |
 | ---- | ---- | ----------- |
-| Toggled | ChangeEventArgs | Fired when the switch changed the state of IsOn property. |
+| Toggled | ChangeEventArgs | Fired when the property *IsOn* has been changed. |
