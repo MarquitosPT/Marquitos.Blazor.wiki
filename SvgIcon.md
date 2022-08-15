@@ -1,16 +1,27 @@
 # SvgIcon
 
 ## Properties 
-
-| Name | Type | Description |
-| ---- | ---- | ----------- |
+<table>
+  <thead>
+    <th>Name</th>
+    <th>Type</th>
+    <th>Description</th>
+  </thead>
+  <tbody>
+    <tr>
+      <td></td> 
+      <td></td> 
+      <td></td>
+    </tr>
+  </tbody>
+</table>
 
 ## Methods
 <table>
   <thead>
     <th>Name</th>
     <th>Parameters</th>
-    <th>Returns</th>
+    <th>Return</th>
     <th>Description</th>
   </thead>
   <tbody>
