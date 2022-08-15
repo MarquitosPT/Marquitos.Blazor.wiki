@@ -14,4 +14,4 @@
 ## Events
 | Name | Parameters | Description |
 | ---- | ---- | ----------- |
-| Toggled | *(none)* | Fired when the property *IsOn* has been changed. |
+| Toggled | *(none)* | Fired when the property `IsOn` has been changed. |
