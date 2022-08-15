@@ -60,7 +60,7 @@
   </thead>
   <tbody>
     <tr>
-      <td> Toggled </td> 
+      <td> <strong>Toggled</strong> </td> 
       <td align="center"> <em>(none)</em> </td> 
       <td> Fired when the property <code>IsOn</code> has been changed. </td>
     </tr>
