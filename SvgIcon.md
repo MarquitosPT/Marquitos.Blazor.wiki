@@ -21,7 +21,7 @@
   <thead>
     <th>Name</th>
     <th>Parameters</th>
-    <th>Return</th>
+    <th>Returns</th>
     <th>Description</th>
   </thead>
   <tbody>
