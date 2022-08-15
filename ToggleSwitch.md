@@ -1,21 +1,68 @@
 # ToggleSwitch
 
 ## Properties 
-
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| **OnContent** | string | The legend to display when the Switch is On. |
-| **OffContent** | string | The legend to display when the switch is Off. |
-| **IsOn** | bool | Indicates if the switch is on or off. |
-| **IsEnabled** | bool | Indicates if the switch is enabled or disabled. |
+<table>
+  <thead>
+    <tr>
+      <th> Name </th>
+      <th> Type </th>
+      <th> Description </th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td> <strong>OnContent</strong> </td> 
+      <td align="center" > <code>string</code> </td> 
+      <td> The legend to display when the Switch is On. </td>
+    </tr>
+    <tr>
+      <td> <strong>OffContent</strong> </td> 
+      <td align="center"> <code>string</code> </td> 
+      <td> The legend to display when the Switch is Off. </td>
+    </tr>
+    <tr>
+      <td> <strong>IsOn</strong> </td> 
+      <td align="center"> <code>bool</code> </td> 
+      <td> Indicates if the switch is on or off. </td>
+    </tr>
+    <tr>
+      <td> <strong>IsEnabled</strong> </td> 
+      <td align="center"> <code>bool</code> </td> 
+      <td> Indicates if the switch is enabled or disabled. </td>
+    </tr>
+  </tbody>
+</table>
 
 ## Methods
-
-| Name | Parameters | Returns | Description |
-| ---- | ---------- | ------- | ----------- |
-| **Toggle()** | *(none)* | `void` | TBD - not available yet. |
+<table>
+  <thead>
+    <th>Name</th>
+    <th>Parameters</th>
+    <th>Returns</th>
+    <th>Description</th>
+  </thead>
+  <tbody>
+    <tr>
+      <td></td> 
+      <td></td> 
+      <td></td> 
+      <td></td>
+    </tr>
+  </tbody>
+</table>
 
 ## Events
-| Name | Parameters | Description |
-| ---- | ---- | ----------- |
-| **Toggled** | *(none)* | Fired when the property `IsOn` has been changed. |
+<table>
+  <thead>
+    <th>Name</th>
+    <th>Parameters</th>
+    <th>Description</th>
+  </thead>
+  <tbody>
+    <tr>
+      <td> Toggled </td> 
+      <td align="center"> <em>(none)</em> </td> 
+      <td> Fired when the property <code>IsOn</code> has been changed. </td>
+    </tr>
+  </tbody>
+</table>
