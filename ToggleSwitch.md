@@ -11,9 +11,9 @@
 
 ## Methods
 
-| Name | Parameters | Description |
-| ---- | ---- | ----------- |
-| **Toggle()** | *(none)* | TBD - not available yet. |
+| Name | Parameters | Returns | Description |
+| ---- | ---------- | ------- | ----------- |
+| **Toggle()** | *(none)* | `void` | TBD - not available yet. |
 
 ## Events
 | Name | Parameters | Description |
