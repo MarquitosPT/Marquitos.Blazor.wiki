@@ -11,6 +11,10 @@
 
 ## Methods
 
+| Name | Parameters | Description |
+| ---- | ---- | ----------- |
+| **Toggle()** | *(none)* | TBD - not available yet. |
+
 ## Events
 | Name | Parameters | Description |
 | ---- | ---- | ----------- |
